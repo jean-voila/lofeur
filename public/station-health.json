@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": 1798699149312,
+  "checkedAt": 1798747028581,
   "entries": {
     "rFZHOHl-L8A": {
       "youtube": {
@@ -12,7 +12,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/lofi/radio.mp3"
       },
-      "checkedAt": 1798699129560
+      "checkedAt": 1798746988884
     },
     "4xDzrJKXOOY": {
       "youtube": {
@@ -24,7 +24,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/synthwave/radio.mp3"
       },
-      "checkedAt": 1798699129573
+      "checkedAt": 1798746988917
     },
     "VAlMDl00mYY": {
       "youtube": {
@@ -36,7 +36,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/lofi-sleep/radio.mp3"
       },
-      "checkedAt": 1798699130137
+      "checkedAt": 1798746989767
     },
     "0sfDth4lMLc": {
       "youtube": {
@@ -48,7 +48,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/halloween-lofi/radio.mp3"
       },
-      "checkedAt": 1798699129988
+      "checkedAt": 1798746989714
     },
     "1Tl2FtV06qo": {
       "youtube": {
@@ -60,7 +60,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/asian-lofi/radio.mp3"
       },
-      "checkedAt": 1798699130659
+      "checkedAt": 1798746990502
     },
     "E2vONfzoyRI": {
       "youtube": {
@@ -72,19 +72,19 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/jazz-lofi/radio.mp3"
       },
-      "checkedAt": 1798699130318
+      "checkedAt": 1798746990534
     },
     "nI725iVsyoQ": {
       "youtube": {
         "available": false,
         "live": false,
-        "reason": "last-known"
+        "reason": "unavailable"
       },
       "audio": {
         "available": true,
         "url": "https://radio.lofigirl.com/listen/sleep-ambient/radio.mp3"
       },
-      "checkedAt": 1798699130963
+      "checkedAt": 1798746991144
     },
     "S_MOd40zlYU": {
       "youtube": {
@@ -96,7 +96,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/dark-ambient/radio.mp3"
       },
-      "checkedAt": 1798699130641
+      "checkedAt": 1798746991257
     },
     "N0snMcR6aaA": {
       "youtube": {
@@ -108,7 +108,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/peaceful-piano/radio.mp3"
       },
-      "checkedAt": 1798699131234
+      "checkedAt": 1798746991864
     },
     "IxPANmjPaek": {
       "youtube": {
@@ -120,7 +120,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/medieval/radio.mp3"
       },
-      "checkedAt": 1798699131568
+      "checkedAt": 1798746991857
     },
     "0muHFBSiybw": {
       "youtube": {
@@ -132,7 +132,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/summer-restful-holidays/radio.mp3"
       },
-      "checkedAt": 1798699131602
+      "checkedAt": 1798746992935
     },
     "A8jDx9TLMQc": {
       "youtube": {
@@ -144,7 +144,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/relaxing-jazz/radio.mp3"
       },
-      "checkedAt": 1798699131971
+      "checkedAt": 1798746992688
     },
     "jXAEIWcGXwE": {
       "youtube": {
@@ -156,7 +156,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/classical-lofi/radio.mp3"
       },
-      "checkedAt": 1798699131936
+      "checkedAt": 1798746993614
     },
     "GSfT7H87zq4": {
       "youtube": {
@@ -168,7 +168,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/synth-ambient/radio.mp3"
       },
-      "checkedAt": 1798699132475
+      "checkedAt": 1798746993813
     },
     "E_XmwjgRLz8": {
       "youtube": {
@@ -180,7 +180,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/chill-guitar/radio.mp3"
       },
-      "checkedAt": 1798699132407
+      "checkedAt": 1798746994376
     },
     "56llPN9tS88": {
       "youtube": {
@@ -192,19 +192,19 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/bossa-lofi/radio.mp3"
       },
-      "checkedAt": 1798699132748
+      "checkedAt": 1798746994631
     },
     "XSXEaikz0Bc": {
       "youtube": {
         "available": false,
         "live": false,
-        "reason": "last-known"
+        "reason": "unavailable"
       },
       "audio": {
         "available": true,
         "url": "https://radio.lofigirl.com/listen/christmas-lofi/radio.mp3"
       },
-      "checkedAt": 1798699133348
+      "checkedAt": 1798746995379
     },
     "CwPCy1GLS38": {
       "youtube": {
@@ -216,7 +216,7 @@
         "available": true,
         "url": "https://radio.lofigirl.com/listen/sad-lofi/radio.mp3"
       },
-      "checkedAt": 1798699132951
+      "checkedAt": 1798746995113
     },
     "vadHXNBy4jQ": {
       "youtube": {
@@ -228,7 +228,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699133438
+      "checkedAt": 1798746996031
     },
     "_jH2oTNRe7g": {
       "youtube": {
@@ -240,7 +240,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699133792
+      "checkedAt": 1798746996214
     },
     "P12XxVMbYXg": {
       "youtube": {
@@ -252,7 +252,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699134187
+      "checkedAt": 1798746996956
     },
     "O_97HkFMhFk": {
       "youtube": {
@@ -264,7 +264,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699133868
+      "checkedAt": 1798746996876
     },
     "yUXwdnOJ_z0": {
       "youtube": {
@@ -276,7 +276,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699134127
+      "checkedAt": 1798746997630
     },
     "XVFUtEh9zrY": {
       "youtube": {
@@ -288,7 +288,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699134591
+      "checkedAt": 1798746997750
     },
     "2oJqY4nhL-c": {
       "youtube": {
@@ -300,7 +300,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699134576
+      "checkedAt": 1798746998282
     },
     "fhL67fnDXcU": {
       "youtube": {
@@ -312,7 +312,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699134904
+      "checkedAt": 1798746998470
     },
     "3G3vzexbf64": {
       "youtube": {
@@ -324,7 +324,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699135252
+      "checkedAt": 1798746999200
     },
     "JCKBaJDRMw4": {
       "youtube": {
@@ -336,7 +336,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699134838
+      "checkedAt": 1798746999034
     },
     "fsPRybb-xXg": {
       "youtube": {
@@ -348,7 +348,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699135368
+      "checkedAt": 1798746999794
     },
     "n2w3VdXRJjw": {
       "youtube": {
@@ -360,7 +360,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699135512
+      "checkedAt": 1798746999891
     },
     "eTP5PZ8NoeU": {
       "youtube": {
@@ -372,7 +372,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699135818
+      "checkedAt": 1798747000506
     },
     "W5FI97ovWog": {
       "youtube": {
@@ -384,7 +384,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699135856
+      "checkedAt": 1798747000725
     },
     "NH8uI4EJ0bo": {
       "youtube": {
@@ -396,7 +396,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699136208
+      "checkedAt": 1798747001463
     },
     "Fxqv9xdLMG4": {
       "youtube": {
@@ -408,7 +408,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699136147
+      "checkedAt": 1798747001488
     },
     "fQ35eh6k0RI": {
       "youtube": {
@@ -420,7 +420,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699136395
+      "checkedAt": 1798747002147
     },
     "cyzx45mupcQ": {
       "youtube": {
@@ -432,7 +432,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699136642
+      "checkedAt": 1798747002200
     },
     "53gNFOqDFcE": {
       "youtube": {
@@ -444,7 +444,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699136634
+      "checkedAt": 1798747002999
     },
     "CBSlu_VMS9U": {
       "youtube": {
@@ -456,7 +456,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699137011
+      "checkedAt": 1798747003048
     },
     "S-4hwfyK-XQ": {
       "youtube": {
@@ -468,7 +468,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699137000
+      "checkedAt": 1798747004061
     },
     "7ccH8u8fj8Y": {
       "youtube": {
@@ -480,7 +480,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699137439
+      "checkedAt": 1798747003859
     },
     "7O9jGGm7PlE": {
       "youtube": {
@@ -492,7 +492,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699137249
+      "checkedAt": 1798747004943
     },
     "Z_8f5IWuTFg": {
       "youtube": {
@@ -504,7 +504,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699137671
+      "checkedAt": 1798747004980
     },
     "qwdzIECTqn8": {
       "youtube": {
@@ -516,7 +516,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699137821
+      "checkedAt": 1798747005737
     },
     "8gJ716dhStg": {
       "youtube": {
@@ -528,7 +528,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699138011
+      "checkedAt": 1798747005885
     },
     "FEKpdb4Kkp4": {
       "youtube": {
@@ -540,7 +540,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699138251
+      "checkedAt": 1798747006500
     },
     "UJs6__K7gSY": {
       "youtube": {
@@ -552,7 +552,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699138349
+      "checkedAt": 1798747006831
     },
     "qEN5ZHDi1Kg": {
       "youtube": {
@@ -564,7 +564,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699138642
+      "checkedAt": 1798747007223
     },
     "8b3fqIBrNW0": {
       "youtube": {
@@ -576,7 +576,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699138608
+      "checkedAt": 1798747007579
     },
     "M8J9zHyyUYc": {
       "youtube": {
@@ -588,7 +588,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699139004
+      "checkedAt": 1798747007853
     },
     "deRDilpdOnE": {
       "youtube": {
@@ -600,7 +600,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699139063
+      "checkedAt": 1798747008375
     },
     "rwLv6YPiGsE": {
       "youtube": {
@@ -612,7 +612,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699139389
+      "checkedAt": 1798747008533
     },
     "aWV6uv8Que0": {
       "youtube": {
@@ -624,7 +624,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699139407
+      "checkedAt": 1798747009147
     },
     "ohyiTPgAxgY": {
       "youtube": {
@@ -636,7 +636,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699139808
+      "checkedAt": 1798747009247
     },
     "xsDnEj2Hx4Q": {
       "youtube": {
@@ -648,7 +648,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699139704
+      "checkedAt": 1798747010160
     },
     "lA9FONoiuFA": {
       "youtube": {
@@ -660,7 +660,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699139988
+      "checkedAt": 1798747010103
     },
     "R_K7UqHplyA": {
       "youtube": {
@@ -672,7 +672,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699140101
+      "checkedAt": 1798747010926
     },
     "wgwcBTrY9og": {
       "youtube": {
@@ -684,7 +684,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699140393
+      "checkedAt": 1798747010903
     },
     "VXY2P8vKgV4": {
       "youtube": {
@@ -696,7 +696,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699140441
+      "checkedAt": 1798747011532
     },
     "VDtjKuS2R3E": {
       "youtube": {
@@ -708,7 +708,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699140725
+      "checkedAt": 1798747011689
     },
     "D6TSIHxNzfU": {
       "youtube": {
@@ -720,7 +720,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699140862
+      "checkedAt": 1798747012405
     },
     "CFGLoQIhmow": {
       "youtube": {
@@ -732,7 +732,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699141075
+      "checkedAt": 1798747012538
     },
     "MadEqVeRFuM": {
       "youtube": {
@@ -744,7 +744,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699141382
+      "checkedAt": 1798747013189
     },
     "WBnjO3zEwCM": {
       "youtube": {
@@ -756,7 +756,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699141599
+      "checkedAt": 1798747013445
     },
     "8Wpy_DOeaP8": {
       "youtube": {
@@ -768,7 +768,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699141728
+      "checkedAt": 1798747014087
     },
     "9zb_6EgG0F8": {
       "youtube": {
@@ -780,7 +780,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699141881
+      "checkedAt": 1798747014242
     },
     "w4TNGhSj2tc": {
       "youtube": {
@@ -792,7 +792,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699142092
+      "checkedAt": 1798747014895
     },
     "cYPJaHT5f3E": {
       "youtube": {
@@ -804,7 +804,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699142183
+      "checkedAt": 1798747014997
     },
     "CMNyHBx1gak": {
       "youtube": {
@@ -816,7 +816,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699142362
+      "checkedAt": 1798747015666
     },
     "mmKguZohAck": {
       "youtube": {
@@ -828,7 +828,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699142637
+      "checkedAt": 1798747015872
     },
     "1YBtzAAChU8": {
       "youtube": {
@@ -840,7 +840,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699142604
+      "checkedAt": 1798747016449
     },
     "EeRfSNx5RhE": {
       "youtube": {
@@ -852,7 +852,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699142953
+      "checkedAt": 1798747016638
     },
     "0MiR7bC9B5o": {
       "youtube": {
@@ -864,7 +864,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699143109
+      "checkedAt": 1798747017254
     },
     "Z-_TTyZUOLk": {
       "youtube": {
@@ -876,7 +876,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699143494
+      "checkedAt": 1798747018034
     },
     "g6LhK0wTemE": {
       "youtube": {
@@ -888,7 +888,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699143425
+      "checkedAt": 1798747017403
     },
     "1bvbsx-hpFc": {
       "youtube": {
@@ -900,7 +900,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699143718
+      "checkedAt": 1798747018267
     },
     "ldDtjQkLsss": {
       "youtube": {
@@ -912,7 +912,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699143899
+      "checkedAt": 1798747018872
     },
     "TlWYgGyNnJo": {
       "youtube": {
@@ -924,7 +924,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699144033
+      "checkedAt": 1798747019246
     },
     "i43tkaTXtwI": {
       "youtube": {
@@ -936,7 +936,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699144404
+      "checkedAt": 1798747019707
     },
     "O7RG-B6N1Vw": {
       "youtube": {
@@ -948,7 +948,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699144527
+      "checkedAt": 1798747020121
     },
     "-R0UYHS8A_A": {
       "youtube": {
@@ -960,7 +960,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699144802
+      "checkedAt": 1798747020670
     },
     "Nyx6SBixRE8": {
       "youtube": {
@@ -972,7 +972,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699144999
+      "checkedAt": 1798747020818
     },
     "1fueZCTYkpA": {
       "youtube": {
@@ -984,7 +984,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699145041
+      "checkedAt": 1798747021687
     },
     "n61ULEU7CO0": {
       "youtube": {
@@ -996,7 +996,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699145440
+      "checkedAt": 1798747023755
     },
     "l98w9OSKVNA": {
       "youtube": {
@@ -1008,7 +1008,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699145280
+      "checkedAt": 1798747021565
     },
     "gnZImHvA0ME": {
       "youtube": {
@@ -1020,7 +1020,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699145797
+      "checkedAt": 1798747022575
     },
     "TURbeWK2wwg": {
       "youtube": {
@@ -1032,7 +1032,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699145742
+      "checkedAt": 1798747023463
     },
     "_tV5LEBDs7w": {
       "youtube": {
@@ -1044,7 +1044,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699146160
+      "checkedAt": 1798747024381
     },
     "BTYAsjAVa3I": {
       "youtube": {
@@ -1056,7 +1056,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699146125
+      "checkedAt": 1798747024474
     },
     "zFhfksjf_mY": {
       "youtube": {
@@ -1068,7 +1068,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699146586
+      "checkedAt": 1798747025203
     },
     "wAPCSnAhhC8": {
       "youtube": {
@@ -1080,7 +1080,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699146616
+      "checkedAt": 1798747025220
     },
     "-FlxM_0S2lA": {
       "youtube": {
@@ -1092,7 +1092,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699146890
+      "checkedAt": 1798747026078
     },
     "lTRiuFIWV54": {
       "youtube": {
@@ -1104,43 +1104,43 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699147069
+      "checkedAt": 1798747026062
     },
     "qnGxK0r57_s": {
       "youtube": {
         "available": false,
         "live": false,
-        "reason": "last-known"
+        "reason": "unavailable"
       },
       "audio": {
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699147304
+      "checkedAt": 1798747026201
     },
     "DftokI1t9Ck": {
       "youtube": {
         "available": false,
         "live": false,
-        "reason": "last-known"
+        "reason": "unavailable"
       },
       "audio": {
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699147583
+      "checkedAt": 1798747026245
     },
     "fJuTWQQbIRA": {
       "youtube": {
         "available": false,
         "live": false,
-        "reason": "last-known"
+        "reason": "unavailable"
       },
       "audio": {
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699147694
+      "checkedAt": 1798747026329
     },
     "nx32Ue0AAA0": {
       "youtube": {
@@ -1152,19 +1152,19 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699147981
+      "checkedAt": 1798747026939
     },
     "q3ywMgG2QEE": {
       "youtube": {
         "available": false,
         "live": false,
-        "reason": "last-known"
+        "reason": "restricted"
       },
       "audio": {
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699147964
+      "checkedAt": 1798747026540
     },
     "suoo5_h3KWU": {
       "youtube": {
@@ -1176,7 +1176,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699148440
+      "checkedAt": 1798747027268
     },
     "1rL3Fj80pCY": {
       "youtube": {
@@ -1188,7 +1188,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699148456
+      "checkedAt": 1798747027646
     },
     "inmtIsvuLQ0": {
       "youtube": {
@@ -1200,7 +1200,7 @@
         "available": null,
         "url": null
       },
-      "checkedAt": 1798699148703
+      "checkedAt": 1798747028009
     }
   }
 }
